@@ -88,6 +88,9 @@ function RepairChoice({ repairs }: { repairs: BookingFormProps['repairs'] }) {
         Repairs <span className="font-normal text-ink-soft">(optional)</span>
       </legend>
       {repairs.map((repair) => {
+        <p className="mt-1 text-sm text-slate-600">
+  Tick the repairs you need; check the price list above for the cost of each repair.
+</p>
         // To show each repair's price too, replace the line under this comment with this line:
         //   const label = repair.name + ', ' + formatPrice(repair.price)
         // and add this line at the top of the file, under the other import lines:
